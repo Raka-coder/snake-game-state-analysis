@@ -1,0 +1,424 @@
+{
+  "grid_size": "20x20",
+  "case_study_1": {
+    "initial_state": {
+      "head": [
+        10,
+        10
+      ],
+      "body": [
+        [
+          10,
+          9
+        ]
+      ],
+      "dir": "DOWN",
+      "food": [
+        14,
+        13
+      ]
+    },
+    "optimal_combinations": 35,
+    "steps": [
+      {
+        "step": 1,
+        "current_head": [
+          10,
+          10
+        ],
+        "current_body": [
+          [
+            10,
+            9
+          ]
+        ],
+        "direction": "DOWN",
+        "rule": "R4 (RIGHT)",
+        "h_before": 7,
+        "next_head": [
+          11,
+          10
+        ],
+        "next_body": [
+          [
+            10,
+            10
+          ]
+        ],
+        "h_after": 6,
+        "status": "In Progress"
+      },
+      {
+        "step": 2,
+        "current_head": [
+          11,
+          10
+        ],
+        "current_body": [
+          [
+            10,
+            10
+          ]
+        ],
+        "direction": "RIGHT",
+        "rule": "R4 (RIGHT)",
+        "h_before": 6,
+        "next_head": [
+          12,
+          10
+        ],
+        "next_body": [
+          [
+            11,
+            10
+          ]
+        ],
+        "h_after": 5,
+        "status": "In Progress"
+      },
+      {
+        "step": 3,
+        "current_head": [
+          12,
+          10
+        ],
+        "current_body": [
+          [
+            11,
+            10
+          ]
+        ],
+        "direction": "RIGHT",
+        "rule": "R4 (RIGHT)",
+        "h_before": 5,
+        "next_head": [
+          13,
+          10
+        ],
+        "next_body": [
+          [
+            12,
+            10
+          ]
+        ],
+        "h_after": 4,
+        "status": "In Progress"
+      },
+      {
+        "step": 4,
+        "current_head": [
+          13,
+          10
+        ],
+        "current_body": [
+          [
+            12,
+            10
+          ]
+        ],
+        "direction": "RIGHT",
+        "rule": "R4 (RIGHT)",
+        "h_before": 4,
+        "next_head": [
+          14,
+          10
+        ],
+        "next_body": [
+          [
+            13,
+            10
+          ]
+        ],
+        "h_after": 3,
+        "status": "In Progress"
+      },
+      {
+        "step": 5,
+        "current_head": [
+          14,
+          10
+        ],
+        "current_body": [
+          [
+            13,
+            10
+          ]
+        ],
+        "direction": "RIGHT",
+        "rule": "R2 (DOWN)",
+        "h_before": 3,
+        "next_head": [
+          14,
+          11
+        ],
+        "next_body": [
+          [
+            14,
+            10
+          ]
+        ],
+        "h_after": 2,
+        "status": "In Progress"
+      },
+      {
+        "step": 6,
+        "current_head": [
+          14,
+          11
+        ],
+        "current_body": [
+          [
+            14,
+            10
+          ]
+        ],
+        "direction": "DOWN",
+        "rule": "R2 (DOWN)",
+        "h_before": 2,
+        "next_head": [
+          14,
+          12
+        ],
+        "next_body": [
+          [
+            14,
+            11
+          ]
+        ],
+        "h_after": 1,
+        "status": "In Progress"
+      },
+      {
+        "step": 7,
+        "current_head": [
+          14,
+          12
+        ],
+        "current_body": [
+          [
+            14,
+            11
+          ]
+        ],
+        "direction": "DOWN",
+        "rule": "R2 (DOWN)",
+        "h_before": 1,
+        "next_head": [
+          14,
+          13
+        ],
+        "next_body": [
+          [
+            14,
+            12
+          ],
+          [
+            14,
+            11
+          ]
+        ],
+        "h_after": 0,
+        "status": "GOAL REACHED (R5 applied)"
+      }
+    ]
+  },
+  "case_study_2": {
+    "initial_state": {
+      "head": [
+        14,
+        13
+      ],
+      "body": [
+        [
+          14,
+          12
+        ],
+        [
+          13,
+          12
+        ]
+      ],
+      "dir": "DOWN",
+      "food": [
+        14,
+        11
+      ]
+    },
+    "steps": [
+      {
+        "step": 1,
+        "current_head": [
+          14,
+          13
+        ],
+        "current_body": [
+          [
+            14,
+            12
+          ],
+          [
+            13,
+            12
+          ]
+        ],
+        "direction": "DOWN",
+        "rule": "R4 (RIGHT)",
+        "h_before": 2,
+        "next_head": [
+          15,
+          13
+        ],
+        "next_body": [
+          [
+            14,
+            13
+          ],
+          [
+            14,
+            12
+          ]
+        ],
+        "h_after": 3,
+        "status": "Detour in progress"
+      },
+      {
+        "step": 2,
+        "current_head": [
+          15,
+          13
+        ],
+        "current_body": [
+          [
+            14,
+            13
+          ],
+          [
+            14,
+            12
+          ]
+        ],
+        "direction": "RIGHT",
+        "rule": "R1 (UP)",
+        "h_before": 3,
+        "next_head": [
+          15,
+          12
+        ],
+        "next_body": [
+          [
+            15,
+            13
+          ],
+          [
+            14,
+            13
+          ]
+        ],
+        "h_after": 2,
+        "status": "Detour in progress"
+      },
+      {
+        "step": 3,
+        "current_head": [
+          15,
+          12
+        ],
+        "current_body": [
+          [
+            15,
+            13
+          ],
+          [
+            14,
+            13
+          ]
+        ],
+        "direction": "UP",
+        "rule": "R3 (LEFT)",
+        "h_before": 2,
+        "next_head": [
+          14,
+          12
+        ],
+        "next_body": [
+          [
+            15,
+            12
+          ],
+          [
+            15,
+            13
+          ]
+        ],
+        "h_after": 1,
+        "status": "Detour in progress"
+      },
+      {
+        "step": 4,
+        "current_head": [
+          14,
+          12
+        ],
+        "current_body": [
+          [
+            15,
+            12
+          ],
+          [
+            15,
+            13
+          ]
+        ],
+        "direction": "LEFT",
+        "rule": "R1 (UP)",
+        "h_before": 1,
+        "next_head": [
+          14,
+          11
+        ],
+        "next_body": [
+          [
+            14,
+            12
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            15,
+            13
+          ]
+        ],
+        "h_after": 0,
+        "status": "GOAL REACHED (R5 applied)"
+      }
+    ]
+  },
+  "benchmarks": {
+    "Greedy Best-First": {
+      "avg_score": 26.59,
+      "max_score": 39,
+      "avg_nodes_expanded": 4.0,
+      "avg_time_ms": 0.0106,
+      "avg_steps": 348.9,
+      "survival_rate_pct": 100.0
+    },
+    "Breadth-First Search (BFS)": {
+      "avg_score": 31.4,
+      "max_score": 41,
+      "avg_nodes_expanded": 107.3,
+      "avg_time_ms": 0.2985,
+      "avg_steps": 398.57,
+      "survival_rate_pct": 100.0
+    },
+    "A* Search": {
+      "avg_score": 31.31,
+      "max_score": 37,
+      "avg_nodes_expanded": 23.91,
+      "avg_time_ms": 0.1098,
+      "avg_steps": 397.83,
+      "survival_rate_pct": 100.0
+    }
+  }
+}

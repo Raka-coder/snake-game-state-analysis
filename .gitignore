@@ -1,0 +1,24 @@
+# Dokumen & Laporan
+*.docx
+*.pdf
+docs/*.docx
+docs/*.pdf
+docs/*.md
+.~lock.*#
+~$*.docx
+
+# Python Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
